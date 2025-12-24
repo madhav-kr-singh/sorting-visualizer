@@ -3,9 +3,9 @@ import * as sortAlgorithms from '../algorithms';
 
 export const useSorting = () => {
     const [array, setArray] = useState([]);
-    const [arraySize, setArraySize] = useState(50);
+    const [arraySize, setArraySize] = useState(15);
     const [algorithm, setAlgorithm] = useState('bubble');
-    const [speed, setSpeed] = useState(50);
+    const [speed, setSpeed] = useState(1);
     const [isPlaying, setIsPlaying] = useState(false);
     const [isSorted, setIsSorted] = useState(false);
     const [comparisons, setComparisons] = useState(0);
@@ -204,3 +204,4 @@ export const useSorting = () => {
         generateRandomArray
     };
 };
+
